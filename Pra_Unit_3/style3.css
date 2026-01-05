@@ -1,0 +1,82 @@
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+h1 {
+    color: #2c3e50;
+    margin-top: 30px;
+}
+
+/* Form styling */
+form {
+    background: #ffffff;
+    padding: 20px;
+    margin: 30px auto;
+    width: 400px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+form p {
+    font-weight: bold;
+    margin-top: 15px;
+    color: #34495e;
+}
+
+input[type="file"] {
+    margin: 10px 0;
+    display: block;
+}
+
+input[type="submit"] {
+    background: #3498db;
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    margin-top: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+input[type="submit"]:hover {
+    background: #2980b9;
+}
+
+/* Uploaded image preview */
+img {
+    margin-top: 15px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    max-width: 100%;
+}
+
+/* Notice and logout button */
+h4 {
+    margin-top: 20px;
+    color: #e74c3c;
+}
+
+button {
+    background: #e74c3c;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #c0392b;
+}

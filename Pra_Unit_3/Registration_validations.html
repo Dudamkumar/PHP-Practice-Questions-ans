@@ -1,0 +1,45 @@
+
+<<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+<form action="res_validation.php" method="post"  class="signin-box">
+<!--minlength="6"       maxlength="8"  required-->
+<label>Enter Name<input type="text" name="name" ></label><br>
+<!-- required-->
+<label>Enter Email<input type="email" name="email" ></label><br>
+<!--min="18" max="19"   required-->
+<label>Enter Age<input type="number" name="age" ></label><br>
+<label>Gender
+<input type="radio" name="gender" value="Male">Male
+<input type="radio" name="gender" value="Female">Female
+</label><br>
+<label>Course
+<select name="course">
+	<option></option>
+	<option value="BCA">BCA</option>
+	<option value="BCS">BCS</option>
+	<option value="MCA">MCA</option>
+	<option value="MSC">MCS</option>
+</select>
+<br>
+<label>Student ID<input type="hidden" name="hidden" value="0"></label>
+</label><br>
+<select name="select">
+	<option></option>
+	<option value="Insert">Insert</option>
+	<option value="Read">Read</option>
+	<option value="Update">Update</option>
+	<option value="Delete">Delete</option>
+</select>
+<label><input type="submit" name="submit" value="Sign-Up"></label>
+<br>
+<input type="submit" name="res" value="Register">
+</form>
+</body>
+</html>

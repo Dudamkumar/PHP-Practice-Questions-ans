@@ -1,0 +1,84 @@
+/* General page styling */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #87ceeb, #00bfff, #1e90ff);
+  background-size: 400% 400%;
+  animation: gradientBG 12s ease infinite;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+/* Background animation */
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Form container */
+form {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+  width: 350px;
+  animation: fadeIn 1.5s ease;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Labels and text */
+form label,
+form {
+  font-weight: 600;
+  color: #1e90ff;
+  font-size: 15px;
+}
+
+/* Inputs */
+form input[type="text"],
+form input[type="email"] {
+  width: 100%;
+  padding: 10px 12px;
+  margin: 10px 0;
+  border: 2px solid #87ceeb;
+  border-radius: 8px;
+  font-size: 14px;
+  background: #f0f8ff;
+  color: #333;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+form input:focus {
+  border-color: #1e90ff;
+  box-shadow: 0 0 8px rgba(30,144,255,0.6);
+  outline: none;
+}
+
+/* Submit button */
+form input[type="submit"] {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #00bfff, #1e90ff, #87ceeb);
+  background-size: 200% 200%;
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.3s ease, background-position 0.5s ease;
+}
+
+form input[type="submit"]:hover {
+  transform: scale(1.05);
+  background-position: right center;
+}

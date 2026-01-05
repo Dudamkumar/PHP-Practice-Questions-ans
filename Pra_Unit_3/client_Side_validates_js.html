@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Login Example</title>
+<script>
+    function click1(){
+        let user = document.getElementById("username").value;
+        let pass = document.getElementById("password").value;
+
+        if(user === "" || pass === ""){
+            alert("Enter the field values");
+        }
+        else{
+            alert("Username: " + user + " | Password: " + pass);
+        }
+    }
+</script>
+</head>
+<body>
+    Username: <input type="text" id="username"><br>
+    Password: <input type="password" id="password"><br>
+    <button onclick="click1()">Submit</button>
+</body>
+</html>
