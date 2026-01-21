@@ -19,8 +19,7 @@ Enter password:<input type="password" name="password">
 </html>
 <?php
 session_start();
-
-//click then store in session variable
+
 if(isset($_POST['submit'])){
 	$name=$_POST['username'];
 	$pass=$_POST['password'];
@@ -28,8 +27,7 @@ if(isset($_POST['submit'])){
   $_SESSION['pass']=$pass;
   echo "Seesion is started ".$_SESSION['name']." ".$_SESSION['pass']."<br>";
   header('Location:welcome.php');
-}
-//rember me statements
+}
 if(isset($_POST['Cookie'])){
 	setcookie('RememberMe',"Remember",time()+3600);
 	echo "Cookieset ".$_COOKIE['RememberMe'];
